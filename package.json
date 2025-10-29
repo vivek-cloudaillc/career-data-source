@@ -1,0 +1,17 @@
+{
+  "name": "career-data",
+  "version": "1.0.0",
+  "description": "Career data processing using ONET and BLS sources",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.10.0",
+    "axios-retry": "^4.5.0",
+    "dotenv": "^16.6.1",
+    "xlsx": "^0.18.5"
+  }
+}

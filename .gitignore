@@ -1,0 +1,5 @@
+node_modules/
+resources/generatedCareerData
+resources/careersLookupData
+resources/detailsResourcesLookupData
+.env
